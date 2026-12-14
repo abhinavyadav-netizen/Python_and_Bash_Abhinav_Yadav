@@ -14,18 +14,18 @@ Practice of core Python programming: conditionals, dictionaries and file handlin
 | `read_file.py` | 4. Read from a File: `open()` + `file.read()` |
 | `sample.txt` | File created by Task 3 and read by Task 4 |
 | `run_demo.sh` | Bash script that runs every task with sample inputs |
-| `outputs/`, `screenshots/` | Output and terminal screenshots of each task |
+| `screenshots/` | Ubuntu terminal screenshots of each task |
 | `Python_and_Bash_Abhinav_Yadav.docx` | Documentation: code, explanations, screenshots |
 
 ## How to run
 
 ```bash
-python grade_checker.py      # use python3 on Linux/macOS
-python student_grades.py
-python write_file.py
-python read_file.py
+python3 grade_checker.py
+python3 student_grades.py
+python3 write_file.py
+python3 read_file.py
 
 bash run_demo.sh             # run all tasks with sample inputs
 ```
 
-Tested with Python 3.12 (Windows 11, Git Bash).
+Tested with Python 3.12.3 on Ubuntu 24.04 (WSL2).
