@@ -1,0 +1,4 @@
+Hello! This file was created using Python.
+Python makes file handling easy.
+open() opens the file and write() adds text to it.
+Always close the file after writing.

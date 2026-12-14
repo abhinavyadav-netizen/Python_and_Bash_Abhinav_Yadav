@@ -1,0 +1,7 @@
+===== Task 3: Write to a File =====
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ ls sample.txt
+ls: cannot access 'sample.txt': No such file or directory
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python write_file.py
+Content written to 'sample.txt' successfully.
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ ls -l sample.txt
+-rw-r--r-- 1 IT 197121 168 Dec 14 16:27 sample.txt

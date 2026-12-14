@@ -1,0 +1,19 @@
+===== Task 1: Grade Checker =====
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python grade_checker.py
+Enter your score (0-100): 95
+Grade: A
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python grade_checker.py
+Enter your score (0-100): 85
+Grade: B
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python grade_checker.py
+Enter your score (0-100): 72
+Grade: C
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python grade_checker.py
+Enter your score (0-100): 64
+Grade: D
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python grade_checker.py
+Enter your score (0-100): 45
+Grade: F
+IT@DESKTOP-S7INC40:~/Python_and_Bash_Abhinav_Yadav$ python grade_checker.py
+Enter your score (0-100): abc
+Invalid input! Please enter a number.
